@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Travel Cost Calculator</title>
+  <link rel="stylesheet" href="Car.css">
+</head>
+
+<body>
+
+<div class="container">
+  <h2>Travel Cost Calculator</h2>
+
+  <input type="number" id="distance" placeholder="Distance (km)" />
+
+  <select id="vehicle">
+    <option value="bike">Bike</option>
+    <option value="car">Car</option>
+  </select>
+
+  <input type="number" id="mileage" placeholder="Mileage (km/l)" />
+
+  <input type="number" id="fuelPrice" placeholder="Fuel Price (₹/liter)" />
+
+  <button onclick="calculate()">Calculate</button>
+
+  <div class="result" id="result"></div>
+</div>
+
+<script src="Car.js"></script>
+
+</body>
+</html>
